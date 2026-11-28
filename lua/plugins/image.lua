@@ -4,6 +4,10 @@ return {
   dependencies = {
     "nvim-treesitter/nvim-treesitter",
   },
+  -- Clear images stuck after buffer/tab switches (image.nvim #365)
+  keys = {
+    { "<leader>ic", "<cmd>lua require('image').clear()<cr>", desc = "Clear stuck images" },
+  },
   opts = {
     backend = "kitty",
     processor = "magick_cli",
